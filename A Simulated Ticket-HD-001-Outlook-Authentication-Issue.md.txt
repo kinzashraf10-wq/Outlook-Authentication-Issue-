@@ -1,0 +1,131 @@
+Helpdesk Incident Report – Outlook Authentication Failure
+1. Project Information
+Project: Microsoft 365 Helpdesk & Troubleshooting
+Ticket ID: HD-001
+Category: Email / Application Troubleshooting
+Application: Microsoft Outlook 2013 (Desktop)
+Operating System: Windows 11
+Priority: Medium
+Status: Resolved by recommended workaround / upgrade
+Incident Type: Simulated Helpdesk Scenario based on a real troubleshooting investigation
+2. User Complaint
+Reported Issue:
+
+An employee reported that Microsoft Outlook repeatedly displayed a Windows Security dialog requesting their username and password.
+
+Although the employee entered the correct credentials, the authentication window continued to appear. The employee could not access their emails through Outlook Desktop.
+
+The employee confirmed that the same email account worked successfully through Outlook on the web.
+
+3. Symptoms Observed
+Repeated Windows Security password prompts.
+Correct credentials did not resolve the issue.
+Outlook Desktop could not establish a successful account connection.
+Outlook on the web allowed successful sign-in.
+No work or school account was connected under Windows Settings.
+Outlook 2013 requested a new email account setup instead of opening the expected mailbox.
+4. Initial Troubleshooting
+The following diagnostic steps were investigated:
+
+Step
+
+Investigation
+
+Finding
+
+1
+
+Tested account through Outlook on the web
+
+Successful sign-in
+
+2
+
+Checked Windows Credential Manager
+
+Repeated prompt remained
+
+3
+
+Checked Access work or school
+
+No connected account
+
+4
+
+Identified Outlook version
+
+Outlook 2013
+
+5
+
+Checked Outlook account configuration
+
+Existing mailbox was not available; setup wizard appeared
+
+5. Root Cause Analysis
+The most likely underlying issue was compatibility between the legacy Outlook 2013 application and modern Microsoft account authentication requirements.
+
+Office 2013 reached end of support on 11 April 2023.
+
+Older Outlook configurations may rely on authentication methods that are no longer suitable for modern account sign-in.
+
+The repeated Windows Security prompt was therefore treated as a possible authentication compatibility issue rather than proof of an incorrect password.
+
+Root cause classification: Legacy application compatibility – suspected, not conclusively confirmed.
+
+6. Recommended Resolution
+Solution A: Upgrade Outlook
+Confirm the user’s email provider and account type.
+Check whether the user has access to a supported Outlook version.
+Install a supported Outlook application.
+Open Outlook and add the existing email account.
+Complete modern sign-in and MFA if requested.
+Confirm that the mailbox loads successfully.
+Solution B: Use Outlook on the web
+If an upgrade is not immediately available:
+
+Open a browser.
+Visit https://outlook.live.com/
+Sign in using the employee’s Microsoft account.
+Confirm access to the inbox.
+Use the web application temporarily while the desktop application issue is addressed.
+Important Technical Note
+Outlook 2013 may not support the modern authentication requirements of a particular Microsoft account configuration. Changing server settings or deleting credentials repeatedly is not a guaranteed solution.
+
+7. Verification Procedure
+After upgrading or switching to the supported web application:
+
+Confirm successful authentication.
+Confirm inbox access.
+Open an existing email.
+Send a test email.
+Confirm successful delivery.
+Check that repeated password prompts no longer appear.
+8. Preventive Recommendations
+Keep Outlook and Windows applications updated.
+Avoid using unsupported Office versions.
+Use modern authentication wherever supported.
+Never share passwords with support technicians.
+Escalate unresolved authentication issues to the Microsoft 365 administrator.
+Maintain documentation of application versions and compatibility issues.
+9. Skills Demonstrated
+Outlook Desktop troubleshooting
+Windows Security authentication investigation
+Microsoft account troubleshooting
+Windows Credential Manager
+Outlook application compatibility
+Root cause analysis
+Incident documentation
+User communication
+Resolution verification
+10. Final Ticket Summary
+The employee experienced repeated Windows Security credential prompts when accessing Outlook Desktop.
+
+Initial investigation confirmed that web-based email access worked, while the desktop application was Outlook 2013.
+
+The legacy application was identified as a potential compatibility factor. The recommended resolution was to move to a supported Outlook application or use Outlook on the web as a temporary workaround.
+
+The incident was documented with a proposed resolution and verification procedure.
+
+Note: This case is based on a simulated helpdesk ticket informed by an actual investigation. The upgrade and final verification steps have not yet been performed.
